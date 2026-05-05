@@ -1,0 +1,75 @@
+{
+  "cognitive_restructuring": {
+    "name": "Cognitive Restructuring",
+    "description": "Challenge negative thoughts with evidence",
+    "steps": [
+      "Identify the situation",
+      "Catch automatic negative thought",
+      "Name the emotion and rate intensity",
+      "Find evidence FOR the thought",
+      "Find evidence AGAINST the thought",
+      "Create balanced alternative thought",
+      "Re-rate emotion intensity"
+    ],
+    "worksheet": true,
+    "duration": "15-20 minutes",
+    "for": ["depression", "anxiety", "overthinking"]
+  },
+  "behavioral_activation": {
+    "name": "Behavioral Activation",
+    "description": "Schedule pleasant activities to improve mood",
+    "steps": [
+      "Review past week's activities",
+      "Identify avoided activities",
+      "Schedule 2-3 pleasant activities",
+      "Predict enjoyment level",
+      "Track actual enjoyment",
+      "Build routine gradually"
+    ],
+    "worksheet": true,
+    "duration": "20-30 minutes",
+    "for": ["depression", "low_energy", "anhedonia"]
+  },
+  "grounding_5_4_3_2_1": {
+    "name": "5-4-3-2-1 Grounding",
+    "description": "Use senses to stay present during anxiety",
+    "steps": [
+      "5 things you can SEE",
+      "4 things you can TOUCH/FEEL",
+      "3 things you can HEAR",
+      "2 things you can SMELL",
+      "1 thing you can TASTE"
+    ],
+    "worksheet": false,
+    "duration": "5-10 minutes",
+    "for": ["panic", "anxiety", "dissociation"]
+  },
+  "breathing_4_7_8": {
+    "name": "4-7-8 Breathing",
+    "description": "Calm nervous system with controlled breathing",
+    "steps": [
+      "Inhale through nose for 4 counts",
+      "Hold breath for 7 counts",
+      "Exhale through mouth for 8 counts",
+      "Repeat 4 cycles",
+      "Notice body sensations"
+    ],
+    "worksheet": false,
+    "duration": "5 minutes",
+    "for": ["anxiety", "insomnia", "stress"]
+  },
+  "worry_time": {
+    "name": "Worry Time",
+    "description": "Contain worry to specific time slots",
+    "steps": [
+      "Set 20-30 min daily 'worry time'",
+      "Postpone worries when they arise",
+      "Write worries during worry time",
+      "Problem-solve or accept",
+      "Practice daily"
+    ],
+    "worksheet": true,
+    "duration": "20-30 minutes daily",
+    "for": ["gad", "overthinking", "chronic_worry"]
+  }
+}
